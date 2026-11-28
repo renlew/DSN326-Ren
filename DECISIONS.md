@@ -57,6 +57,85 @@ Thanks,
 Ren Lewis
 
 
+## Week 5: Studio - The Build 11/25/2026 ##
+
+**All five tasks**
+1. Updates guest's delivery address in the system immediately.
+2. Party of 10 needs to be reduced to party of 7 for 11.28.
+3. Need Chicken Enchillads with no beans to-go by 4:58pm.
+4. Table 2 needs 1 Margarita pizza, no basil, and 3 grilled salmons by 12:10pm.
+5. Ectra side of rice to table 2 by 12:20pm.
+
+Food items are able to be voided but new orders can't be taken and times and dates can't be changed or updated on the handheld device.
+
+**Actual components**
+-Cards
+-Buttons
+-Line
+
+**Tokens by name**
+Type
+--type-label-size
+--type-label-line
+--type-label-weight
+--type-heading-size
+--type-heading-line
+--type-heading-weight
+--type-caption-size
+--type-caption-line
+--type-caption-weight
+--type-body-size
+--type-body-line
+--type-body-weight
+
+Colors
+--interactive-default
+--text-on-brand
+--surface-subtle
+--text-primary
+--text-secondary
+--surface-raised
+--border-strong
+--feedback-info-subtle
+--text-link
+--surface-default
+
+
+Spacing
+--space-inline-sm
+--space-inline-md
+--space-inset-sm
+--space-inset-md
+--space-gap-sm
+--space-stack-sm
+
+
+Size
+--button-min-width
+
+
+Border
+--radius-strong
+--radius-sm
+--radius-md
+
+
+**Correct density and environment by device**
+Service
+
+
+**What Differed**
+The size of the void button was larger than the held and fired buttons with the generated low fidelity wireframe. 
+
+The second frame showed that negative sign with a dotted border for orders with one item only.
+
+Additional text was added to the third frame for a client ID request. 
+
+
+
+
+
+
 
 
 Write it as you go. Reconstructing this in Week 7 produces a file that reads like a case study rather than a record, and the design walkthrough will find the difference.
