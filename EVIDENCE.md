@@ -151,4 +151,69 @@ Failure threshold: Determined by how the participant doesn't try to void an item
 2. Option to edit orders between terminal and handheld UI for server to make edits without affecting terminal UI.  
 
 
+## Comparison Report
+
+**1. Method**
+|    | Device | Role card | recruited how |
+| P1 | Tablet | HEARD-163 | Friend, same recruit from last time |
+| P2 | Tablet | HEARD-163 | Friend, same recruit from last time |
+
+--Consent line read to both parties.
+
+**2. Raw Results**
+| Task | P1 (wk2) | P2 (wk2) | Wk6 first | Wk6 first |
+| Update guest's delivery address in the system immediately. | | | 0 of 1 / start: 4:30pm / 35s / gave up 4:30 | 0 of 1 / start: 2:00pm /  20s / gave up at 2:00 |
+| Party of 10 needs to be reduced to party of 7 for 11.28. | | | 0 of 1 / start: 4:30pm / 21s / gave up 4:31 | 0 of 1 / start: 2:00pm /  16s / gave up at 2:00 |
+| Need Chicken Enchiladas with no beans to-go by 4.58pm. | | | 0 of 1 / start: 4:31pm / 30s / gave up 4:32 | 0 of 1 / start: 2:00pm /  28s / gave up at 2:01 |
+| Table 2 needs 1 Margarita pizza, no basil, and 3 Grilled Salmons by 12.10pm. | | | 0 of 1 / start: 4:32pm / 12s / gave up 4:32 | 0 of 1 / start: 2:01pm /  12s / gave up at 2:01 |
+| Extra side of rice to table 2 by 12.20pm. | | | 0 of 1 / start: 4:32pm / 10s / gave up 4:32 | 0 of 1 / start: 2:01pm /  11s / gave up at 2:01 |
+
+**3. The pre-registered measure**
+The measure I named in Week 2: Participants can void an item in an order rather than voiding the whole order for line.
+The threshold I set: Measured by participant's ability to void an ingredient from an order.
+What happened: Participants have the ability to void items from orders.
+Did I hit it?: Y 
+
+**4. Why this comparison is unfair to the original**
+1. 
+P1
+Age: 27
+Tech comfort: high
+English as first language: Yes
+Patience: Medium to low
+
+P2
+Age: 34
+Tech comfort: high
+English as first language: Yes
+Patience: Medium to high
+
+2. Fake items: 
+-additional windows
+-void buttons
+-add and subtract buttons
+-confirmation buttons
+-cancel buttons
+
+These elements make tasks easier because the user won't need to switch to a stationary device to void and item. The user has the ability to void any food item within the order or back out of the action if needed on a handheld device.
+
+3. My build covers three screens. The current version has one screen and doesn't allow the user to void food items on the handheld device.
+
+4. What's missing from the build is a final confirmation window that should appear after the user inputs their employee ID to complete a void and an error for incorrect employee ID input. These screen allow for the user to confirm that the ID is correct and to cancel the void post ID input.
+
+5. They were understanding that it is student work but were generally confused by the tasks asked of them. Participants expected the tasks to be centered around this part of the application specifically.
+
+6. My knowledge of the build didn't leak into the session. Since the users were more familiar with the concept of the application and there weren't as many windows as the first session, there was much less dialogue and wondering so I didn't feel a pressure to intervene. The session went much quicker and was fairly smooth for both participants.
+
+Two of my own
+1. Participants have fewer windows to interact with than in the original.
+2. Participants had a better understanding of the tasks being asked of them.
+
+**5. The framing sentence**
+
+Directional signal from four sessions, not statistically meaningful. Before this could ship, we'd need to run 8 with 4 other participants measuring their ability to navigate the application and make a void and an error, and the result that would settle it is the participants are able to make a successful void.
+
+**6. What I'd change now**
+My next step would be to add another window to confirm that the employee ID information is correct and add an error message if the input information is incorrect.
+
 
